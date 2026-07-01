@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "plugins": {
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "project",
+        "projectPath": "C:\\Users\\pba\\source\\repos\\esg_platform",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\28d4bbeb108c",
+        "version": "28d4bbeb108c",
+        "installedAt": "2026-03-10T11:53:07.716Z",
+        "lastUpdated": "2026-05-06T04:30:51.522Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      },
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\28d4bbeb108c",
+        "version": "28d4bbeb108c",
+        "installedAt": "2026-03-10T11:53:42.734Z",
+        "lastUpdated": "2026-05-13T07:12:39.784Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\feature-dev\\28d4bbeb108c",
+        "version": "28d4bbeb108c",
+        "installedAt": "2026-03-10T11:57:05.039Z",
+        "lastUpdated": "2026-05-13T07:12:39.773Z",
+        "gitCommitSha": "205b6e0b30366a969412d9aab7b99bea99d58db1"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\claude-md-management\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-16T13:31:45.181Z",
+        "lastUpdated": "2026-03-16T13:31:45.181Z",
+        "gitCommitSha": "d5c15b861cd23e3102215c26020368ad5134dc47"
+      }
+    ],
+    "commit-commands@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\commit-commands\\28d4bbeb108c",
+        "version": "28d4bbeb108c",
+        "installedAt": "2026-03-16T13:32:27.830Z",
+        "lastUpdated": "2026-05-13T07:12:39.813Z",
+        "gitCommitSha": "d5c15b861cd23e3102215c26020368ad5134dc47"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "project",
+        "projectPath": "C:\\Users\\pba\\source\\repos\\bw_wind_parks_app",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\security-guidance\\28d4bbeb108c",
+        "version": "28d4bbeb108c",
+        "installedAt": "2026-03-24T08:44:23.321Z",
+        "lastUpdated": "2026-04-29T10:37:04.147Z",
+        "gitCommitSha": "79caa0d824acb760fd9c023acb39c6c7da5ee7fc"
+      }
+    ],
+    "claude-code-setup@claude-plugins-official": [
+      {
+        "scope": "project",
+        "projectPath": "C:\\Users\\pba\\source\\repos\\bw_wind_parks_app",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\claude-code-setup\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-24T08:44:44.298Z",
+        "lastUpdated": "2026-03-24T08:44:44.298Z",
+        "gitCommitSha": "79caa0d824acb760fd9c023acb39c6c7da5ee7fc"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\5.1.0",
+        "version": "5.1.0",
+        "installedAt": "2026-03-25T13:37:44.115Z",
+        "lastUpdated": "2026-05-05T05:53:15.855Z",
+        "gitCommitSha": "8ea39819eed74fe2a0338e71789f06b30e953041"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\playwright\\28d4bbeb108c",
+        "version": "28d4bbeb108c",
+        "installedAt": "2026-03-26T17:11:11.787Z",
+        "lastUpdated": "2026-05-13T07:12:39.799Z",
+        "gitCommitSha": "4fe2d20a31481edd207d1f9366d44b9199879c33"
+      }
+    ],
+    "codex@openai-codex": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\openai-codex\\codex\\1.0.2",
+        "version": "1.0.2",
+        "installedAt": "2026-04-01T04:10:02.289Z",
+        "lastUpdated": "2026-04-01T04:10:02.289Z",
+        "gitCommitSha": "8e403f9d4b496b0b0aff50fa3673f889f6a22cb1"
+      }
+    ],
+    "ralph-loop@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\pba\\.claude\\plugins\\cache\\claude-plugins-official\\ralph-loop\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-04-02T07:51:07.808Z",
+        "lastUpdated": "2026-04-02T07:51:07.808Z",
+        "gitCommitSha": "af841a095968e1c1dc9ed416b1d6d44352173ff3"
+      }
+    ]
+  }
+}
